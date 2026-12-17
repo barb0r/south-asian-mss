@@ -6454,6 +6454,30 @@
                     </note>
                 </bibl>
                 
+                
+                <bibl xml:id="work_00298">
+                    <title type="uniform" xml:lang="sa">Śikṣācatuṣṭaya</title>
+                        <title type="display" xml:lang="sa">Śikṣācatuṣṭaya</title>
+                        <title type="variant" xml:lang="sa">Śikṣā Catuṣṭaya</title>
+                    <!--<idno type="VIAF"></idno>-->
+                    <idno type="local">00298</idno>
+                    <!-- <idno type="PANDIT"></idno>-->
+                    <note type="links">
+                        <list type="links">
+                          <!--  <item>
+                                <ref target="https://viaf.org/viaf//">
+                                    <title>VIAF</title>
+                                </ref>
+                            </item>-->
+                            <!-- <item>
+                                <ref target="https://www.panditproject.org/entity//work">
+                                    <title>PANDIT</title>
+                                </ref>
+                            </item>-->
+                        </list>
+                    </note>
+                </bibl>
+                
             </listBibl>
         </body>
     </text>

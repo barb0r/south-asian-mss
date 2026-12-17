@@ -4919,6 +4919,30 @@
                     </note>           -->        
                 </person>
                 
+                <person xml:id="person_00232">
+                    <persName type="standard" xml:lang="sa">Gakedāreśvara</persName>
+                    <persName type="display" xml:lang="sa">Gakedāreśvara</persName>
+                    <!--      <idno type="VIAF"></idno>-->
+                    <idno type="local">00232</idno>
+                    <!--   <idno type="PANDIT"></idno>-->
+                    <!--<note type="links">
+                        <list type="links">
+                            <item>
+                                <ref target="https://viaf.org/viaf//">
+                                    <title>VIAF</title>
+                                </ref>
+                            </item>
+                            <item>
+                                <ref target="https://www.panditproject.org/entity//person">
+                                    <title>PANDIT</title>
+                                </ref>
+                            </item>
+                        </list>
+                    </note>           -->
+                    <note>A scribe of <idno type="shelfmark">MS Max Müller e. 7 (1)</idno>.</note>
+                </person>
+                
+                
                 <person xml:id="person_">
                 <persName type="standard" xml:lang="sa">Sempronius, Titius Caius</persName>
                 <persName type="display" xml:lang="sa">Titius Caius Sempronius</persName>
